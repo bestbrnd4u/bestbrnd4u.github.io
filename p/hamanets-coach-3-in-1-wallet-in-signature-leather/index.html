@@ -2,7 +2,7 @@
 <html lang="uk" data-season="standard">
 
 <head>
-<script>window.ASSET_VERSIONS = {"data/analytics.json":"707bd1f8","data/brands.json":"7a6c2900","data/catalog.json":"7af5999c","data/categories.json":"2c24d857","data/chat-answers.json":"de163d93","data/chat-bot.json":"80e24831","data/collections.json":"858469e9","data/delivery.json":"3d6f2eab","data/home.json":"179e2c76","data/i18n-en.json":"1fd40ffb","data/i18n-ru.json":"e79b24cc","data/image-variants.json":"8d6e1e7e","data/instagram-links.json":"610ebd7b","data/legal.json":"f84751b2","data/notifications.json":"a35b367f","data/page-texts.json":"9666f432","data/product-texts.json":"e9b88208","data/products-updated.json":"3da58ea6","data/products.json":"ae78eb0a","data/promo-popups.json":"0940ece5","data/promotions.json":"92880867","data/reviews.json":"5f36b2ea","data/search-banners.json":"9adaab83","data/season.json":"17f1306b","data/security.json":"0c05c691","data/size-groups.json":"7f4d6d1e","data/telegram.json":"94d77add"};</script>
+<script>window.ASSET_VERSIONS = {"data/analytics.json":"707bd1f8","data/brands.json":"7a6c2900","data/catalog.json":"83034071","data/categories.json":"2c24d857","data/chat-answers.json":"de163d93","data/chat-bot.json":"3c93e44e","data/collections.json":"858469e9","data/delivery.json":"3d6f2eab","data/home.json":"179e2c76","data/i18n-en.json":"1fd40ffb","data/i18n-ru.json":"e79b24cc","data/image-variants.json":"8d6e1e7e","data/instagram-links.json":"610ebd7b","data/legal.json":"f84751b2","data/notifications.json":"a35b367f","data/page-texts.json":"9666f432","data/product-texts.json":"e9b88208","data/products-updated.json":"e14a7127","data/products.json":"68d30e8b","data/promo-popups.json":"0940ece5","data/promotions.json":"92880867","data/reviews.json":"5f36b2ea","data/search-banners.json":"9adaab83","data/season.json":"17f1306b","data/security.json":"0c05c691","data/size-groups.json":"7f4d6d1e","data/telegram.json":"94d77add"};</script>
 
 <!-- Сторінка лежить у /p/<slug>/, а скрипти будують шляхи як
      з кореня ("data/products.json", "assets/images/…").
@@ -88,8 +88,8 @@
         "@type": "ShippingDeliveryTime",
         "handlingTime": {
           "@type": "QuantitativeValue",
-          "minValue": 1,
-          "maxValue": 2,
+          "minValue": 5,
+          "maxValue": 10,
           "unitCode": "DAY"
         },
         "transitTime": {
@@ -105,7 +105,7 @@
         "currency": "UAH"
       }
     },
-    "availability": "https://schema.org/InStock"
+    "availability": "https://schema.org/BackOrder"
   }
 }
 </script>
@@ -168,7 +168,7 @@ window.PRODUCT_ID = 69;
 // повний запис товару прямо в сторінці: із ним product.js
 // малює картку одразу, а каталог довантажує лише заради
 // «схожих» і «переглянутих» — і бере полегшений
-window.PRODUCT_DATA = {"gender":["Чоловікам"],"preOrderDays":"5–10 робочих днів","forcePublish":false,"material":"Натуральна теляча шкіра","brand":"Coach","price":3800,"preOrder":false,"dimensions":"11 × 9,5 × 2 см","variants":[{"color":"Чорний","hex":"#000000","images":["/assets/images/products/uploads/set-vi-coach-men-s-coin-wallet-black-one-ecc71a62.webp?v=6e2b945d","/assets/images/products/uploads/lussocitta_coach_cr957_blk_1_700x.webp?v=90339365","/assets/images/products/uploads/lussocitta_coach_cr957_blk_2_700x.webp?v=730e62e7"],"article":"69-1","stock":{"ONESIZE":1},"inStock":1}],"preOrderPrepayment":50,"sizes":["ONESIZE"],"splitByColor":true,"searchKeywords":["Coach CR957","Coach 3-In-1 Wallet","Coach Men's Wallet","гаманець Coach чоловічий","чоловічий гаманець Coach","чоловічий шкіряний гаманець","чорний гаманець","шкіряний гаманець","гаманець для карток","гаманець для купюр","брендовий чоловічий гаманець","оригінальний Coach","коуч","коач"],"isNew":false,"title":"Гаманець Coach 3-In-1 Wallet In Signature Leather","reviews":0,"instagramBlock":"general","description":"Практичний чоловічий гаманець Coach 3-In-1 Wallet In Signature Leather у класичному чорному кольорі. Модель поєднує місткий гаманець та знімну внутрішню вставку, яку можна використовувати окремо.\nОсновне відділення має 8 слотів для банківських карток та повнорозмірні відділення для купюр. Знімна вставка оснащена віконцем для ID та двома додатковими слотами для карток. Лаконічний дизайн із фірмовим логотипом Coach робить модель універсальним варіантом для повсякденного використання","sku":"CR957","rating":5,"category":"Гаманці","slug":"hamanets-coach-3-in-1-wallet-in-signature-leather","id":69,"color":"Чорний","images":["/assets/images/products/uploads/set-vi-coach-men-s-coin-wallet-black-one-ecc71a62.webp","/assets/images/products/uploads/lussocitta_coach_cr957_blk_1_700x.webp","/assets/images/products/uploads/lussocitta_coach_cr957_blk_2_700x.webp"],"legacySlugs":["гаманець-coach-3-in-1-wallet-in-signature-leather"],"compartments":"Вісім відділень для карток; знімний вкладиш із віконцем для документа та ще двома відділеннями для карток; повнорозмірне відділення для купюр","article":"69","brandLogo":"/assets/images/brands/coach-logo.png?v=7255f7a0","inStock":1};
+window.PRODUCT_DATA = {"gender":["Чоловікам"],"preOrderDays":"5–10 робочих днів","forcePublish":false,"material":"Натуральна теляча шкіра","brand":"Coach","price":3800,"preOrder":true,"dimensions":"11 × 9,5 × 2 см","variants":[{"color":"Чорний","hex":"#000000","images":["/assets/images/products/uploads/set-vi-coach-men-s-coin-wallet-black-one-ecc71a62.webp?v=6e2b945d","/assets/images/products/uploads/lussocitta_coach_cr957_blk_1_700x.webp?v=90339365","/assets/images/products/uploads/lussocitta_coach_cr957_blk_2_700x.webp?v=730e62e7"],"article":"69-1","stock":{"ONESIZE":0},"inStock":0}],"preOrderPrepayment":50,"sizes":["ONESIZE"],"splitByColor":true,"searchKeywords":["Coach CR957","Coach 3-In-1 Wallet","Coach Men's Wallet","гаманець Coach чоловічий","чоловічий гаманець Coach","чоловічий шкіряний гаманець","чорний гаманець","шкіряний гаманець","гаманець для карток","гаманець для купюр","брендовий чоловічий гаманець","оригінальний Coach","коуч","коач"],"isNew":false,"title":"Гаманець Coach 3-In-1 Wallet In Signature Leather","reviews":0,"instagramBlock":"general","description":"Практичний чоловічий гаманець Coach 3-In-1 Wallet In Signature Leather у класичному чорному кольорі. Модель поєднує місткий гаманець та знімну внутрішню вставку, яку можна використовувати окремо.\nОсновне відділення має 8 слотів для банківських карток та повнорозмірні відділення для купюр. Знімна вставка оснащена віконцем для ID та двома додатковими слотами для карток. Лаконічний дизайн із фірмовим логотипом Coach робить модель універсальним варіантом для повсякденного використання","sku":"CR957","rating":5,"category":"Гаманці","slug":"hamanets-coach-3-in-1-wallet-in-signature-leather","id":69,"color":"Чорний","images":["/assets/images/products/uploads/set-vi-coach-men-s-coin-wallet-black-one-ecc71a62.webp","/assets/images/products/uploads/lussocitta_coach_cr957_blk_1_700x.webp","/assets/images/products/uploads/lussocitta_coach_cr957_blk_2_700x.webp"],"legacySlugs":["гаманець-coach-3-in-1-wallet-in-signature-leather"],"compartments":"Вісім відділень для карток; знімний вкладиш із віконцем для документа та ще двома відділеннями для карток; повнорозмірне відділення для купюр","article":"69","brandLogo":"/assets/images/brands/coach-logo.png?v=7255f7a0","inStock":0};
 // адреси власних сторінок категорії, розділу й бренду — щоб
 // крихти після рендеру JS вели туди ж, куди в розмітці
 window.PRODUCT_TAXONOMY = {"category":{"Гаманці":"categories/hamantsi/"},"department":{"Аксесуари":"departments/aksesuary/"},"brand":{"Coach":"brands/coach/"},"pair":{"Гаманці Coach":"brands/coach/hamantsi/"}};
@@ -469,7 +469,7 @@ BestBrnd4u
                 <li><strong>Розміри:</strong> ONESIZE</li>
     </ul>
 
-    <p class="product-static-status">В наявності</p>
+    <p class="product-static-status">Під замовлення</p>
 
 </div>
 </div>
